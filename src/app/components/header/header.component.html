@@ -6,12 +6,20 @@
         de SurOeste
         
       </div>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarDropdown" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+      <!-- Menú de ordenador -->
+      <div class="menu-escritorio d-none d-lg-flex">
+        <button *ngFor="let opcion of opciones" type="button"
+                [class.activa]="opcion.pagina === paginaActual"
+                [attr.aria-current]="opcion.pagina === paginaActual ? 'page' : null"
+                (click)="hambClicked(opcion.pagina)">{{ opcion.texto }}</button>
+        <button type="button" (click)="scrollToBottom()">Contacto</button>
+      </div>
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarDropdown" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
     </div>
 </nav>
-<div class="collapse black-shadow bg-white position-absolute end-0" id="navbarDropdown">
+<div class="collapse d-lg-none black-shadow bg-white position-absolute end-0" id="navbarDropdown">
     <div class="d-flex flex-column text-end padding-dropdown space-letters py-3">
         <div (click)="hambClicked('inicio')">I n i c i o</div><hr/>
         <div (click)="hambClicked('discografia')">D i s c o g r a f í a</div><hr/>

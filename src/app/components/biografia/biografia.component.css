@@ -11,3 +11,36 @@ main > div{
 span {
     font-weight: bold;
 }
+
+/* ---------- Ordenador ---------- */
+@media (min-width: 992px) {
+    main {
+        max-width: 76rem;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+    }
+
+    .bio {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 36rem);
+        column-gap: 4rem;
+        padding: 1.5rem 0 0;
+    }
+
+    /* La foto acompaña al texto mientras se baja */
+    .bio .img-bio {
+        grid-row: 1 / span 20;
+        position: sticky;
+        top: 2rem;
+        align-self: start;
+    }
+
+    .bio .img-bio img {
+        border-radius: 7px;
+    }
+
+    .bio p {
+        grid-column: 2;
+        line-height: 1.7;
+    }
+}

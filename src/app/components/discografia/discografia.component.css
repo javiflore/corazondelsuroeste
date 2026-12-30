@@ -11,3 +11,42 @@ main > div{
 span {
     font-weight: bold;
 }
+
+/* ---------- Ordenador ---------- */
+@media (min-width: 992px) {
+    main {
+        max-width: 76rem;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+    }
+
+    .discos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 3rem;
+        padding: 1.5rem 0 0;
+    }
+
+    /* Las carátulas miden unos 240px: a ese tamaño se ven nítidas */
+    .discos .card {
+        flex-direction: row;
+        margin: 0 !important;
+        overflow: hidden;
+    }
+
+    .discos .card-img-top {
+        width: 15rem;
+        height: 15rem;
+        object-fit: cover;
+        border-radius: 0;
+    }
+
+    .discos .card-body {
+        align-self: center;
+        padding: 2rem;
+    }
+
+    .discos .card-title {
+        font-size: 1.5rem;
+    }
+}

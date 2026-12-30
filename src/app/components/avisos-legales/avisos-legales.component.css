@@ -1,0 +1,8 @@
+/* ---------- Ordenador ---------- */
+@media (min-width: 992px) {
+    main {
+        max-width: 48rem;
+        margin: 0 auto;
+        line-height: 1.6;
+    }
+}

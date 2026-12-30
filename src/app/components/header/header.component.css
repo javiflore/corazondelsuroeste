@@ -19,3 +19,52 @@
     background-position: center; /* Ajusta la posición de la imagen */
     background-repeat: no-repeat; /* Evita la repetición de la imagen */
 }
+
+/* ---------- Ordenador ---------- */
+@media (min-width: 992px) {
+    nav {
+        height: 5.5rem;
+    }
+
+    .navbar-img {
+        background-image: linear-gradient(rgba(11, 21, 26, 0.6), rgba(11, 21, 26, 0.6)), url('../../../assets/images/musgo.jpg');
+    }
+
+    .container-fluid {
+        max-width: 76rem;
+        padding: 0 2rem;
+    }
+
+    .name {
+        padding-left: 0 !important;
+        font-size: 1.5rem;
+        line-height: 1.25;
+        cursor: pointer;
+    }
+
+    .menu-escritorio {
+        gap: 0.5rem;
+    }
+
+    .menu-escritorio button {
+        padding: 0.5rem 1rem;
+        background: none;
+        color: #fff;
+        letter-spacing: 1px;
+        border-bottom: 2px solid transparent;
+    }
+
+    .menu-escritorio button:hover,
+    .menu-escritorio .activa {
+        border-bottom-color: #fff;
+    }
+
+    .menu-escritorio .activa {
+        font-weight: 600;
+    }
+
+    .menu-escritorio button:focus-visible {
+        outline: 2px solid #fff;
+        outline-offset: 2px;
+    }
+}

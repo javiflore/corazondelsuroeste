@@ -1,6 +1,11 @@
+.video iframe {
+    width: 100%;
+    height: 315px;
+}
+
 /* Separación entre un vídeo y el siguiente */
-main > p + h3,
-main > iframe + iframe {
+.video + .video,
+.video iframe + iframe {
     margin-top: 3rem;
 }
 
@@ -22,6 +27,7 @@ span {
 
 .hero-content h1 {
     height: 1em;
+    margin-top: 1rem;
 }
 
 /* Enlaces discografía */
@@ -34,7 +40,7 @@ a{
   .btn-escuchar {
     background-color: #4CAF50;
     color: white;
-    padding: 15px 32px;
+    padding: 0;
     text-align: center;
     text-decoration: none;
     display: inline-block;
@@ -46,7 +52,156 @@ a{
     box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);    transition: all 0.2s ease-in-out;
   }
   
+  /* El relleno va en el enlace para que se pueda pulsar todo el botón */
+  .btn-escuchar a {
+    display: block;
+    padding: 15px 32px;
+  }
+
   .btn-escuchar:active {
     transform: scale(0.95);
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
   }
+
+/* ---------- Ordenador ---------- */
+@media (min-width: 992px) {
+  main {
+    padding: 0 0 4rem;
+  }
+
+  .separador {
+    display: none;
+  }
+
+  /* Portada: texto a la izquierda y foto fundida con el fondo a la derecha */
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 35rem;
+    align-items: center;
+    height: clamp(30rem, calc(100vh - 8rem), 40rem);
+    padding-left: max(2rem, calc((100% - 72rem) / 2));
+    padding-right: max(0rem, calc((100% - 72rem) / 2));
+    background: #0b151a;
+    color: var(--color-fondo);
+    text-align: left !important;
+    overflow: hidden;
+  }
+
+  .hero .img-bio {
+    order: 2;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .hero .img-bio img {
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 70%;
+    border-radius: 0;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 45%, #000 88%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 45%, #000 88%, transparent);
+  }
+
+  .hero h1 {
+    height: auto;
+    margin: 0 0 1rem;
+    font-size: clamp(3rem, 4.5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  .hero h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+
+  .hero p {
+    max-width: 28rem;
+    margin-bottom: 2rem;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+
+  .btn-escuchar {
+    margin: 0;
+    background-color: #2e7d32;
+  }
+
+  .btn-escuchar:hover {
+    background-color: #256628;
+  }
+
+  .btn-escuchar a {
+    color: #fff;
+  }
+
+  /* Vídeos: el primero destacado y el resto en dos columnas */
+  .videos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4rem 3rem;
+    max-width: 76rem;
+    margin: 0 auto;
+    padding: 4rem 2rem 0;
+  }
+
+  .video + .video,
+  .video iframe + iframe {
+    margin-top: 0;
+  }
+
+  .video iframe {
+    display: block;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 1rem;
+    border-radius: 7px;
+  }
+
+  .video p {
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  /* A lo ancho: el primero y, si se queda solo en su fila, el último normal */
+  .video:first-child,
+  .video:nth-child(even):nth-last-child(2) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto 1fr;
+    column-gap: 3rem;
+  }
+
+  .video:first-child iframe,
+  .video:nth-child(even):nth-last-child(2) iframe {
+    grid-area: 1 / 1 / -1 / 2;
+    margin: 0;
+  }
+
+  .video:first-child h3,
+  .video:nth-child(even):nth-last-child(2) h3 {
+    grid-area: 2 / 2;
+  }
+
+  .video:first-child p,
+  .video:nth-child(even):nth-last-child(2) p {
+    grid-area: 3 / 2;
+  }
+
+  .video:first-child h3 {
+    font-size: 2rem;
+  }
+
+  .video-doble {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 3rem;
+  }
+
+  .video-doble h3 {
+    grid-column: 1 / -1;
+  }
+}

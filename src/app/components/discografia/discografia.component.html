@@ -21,7 +21,7 @@
         </div>
     </div> -->
 
-    <div >
+    <div class="discos">
         <div *ngFor="let album of discographyData" class="card mb-3">
           <a *ngIf="album.spotifyUrl" href="{{ album.spotifyUrl }}">
             <img [src]="album.imageUrl" class="card-img-top" alt="carátula del album {{ album.title }}">

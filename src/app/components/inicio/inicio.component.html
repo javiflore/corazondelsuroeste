@@ -1,10 +1,13 @@
 <main>
-  <section class="text-center">
+  <section class="hero text-center">
     <div class="img-bio">
-      <img src="./assets/images/jrlm2.png" alt="">
+      <picture>
+        <source media="(min-width: 992px)" srcset="./assets/images/jrlm.png">
+        <img src="./assets/images/jrlm2.png" alt="Corazón de Suroeste cantando con su guitarra en un concierto nocturno">
+      </picture>
         </div>
     <div class="hero-content">
-        <h1 class="colorFondo">Corazón de Suroeste</h1>
+        <h1>Corazón de Suroeste</h1>
         <h2>Canciones con alma de Extremadura</h2>
         <p>Descubre la música de un cantautor único que combina la medicina con la pasión por la música country.</p>
         <button class="btn-escuchar">
@@ -14,57 +17,62 @@
         </button>
     </div>
 </section>
-  <div  class="py-3">
+  <div class="separador py-3">
     <hr>
   </div>
 
+  <!-- Para añadir un vídeo: copia un <article class="video"> y ponlo el primero.
+       En ordenador, el primero sale destacado y los demás en dos columnas. -->
+  <section class="videos">
+    <article class="video">
+      <h3 class="pb-2">Hadas de Colores, villancico de Navidad 2026</h3>
+      <iframe src="https://www.youtube.com/embed/MWzPTiVz2NM" title="Hadas de Colores - Corazón de Suroeste" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <p>
+        La <span>Navidad</span> llega a las calles de Badajoz de la mano de
+        Corazón de Suroeste. Un villancico lleno de <span>ilusión y esperanza</span>,
+        con un videoclip rodado bajo las luces navideñas de la ciudad, para
+        compartir estas fiestas con las personas que más queremos.
+      </p>
+    </article>
 
-    <h3 class="pb-2">Hadas de Colores, villancico de Navidad 2026</h3>
-    <iframe style="width: 100%; height: 315px;" src="https://www.youtube.com/embed/MWzPTiVz2NM" title="Hadas de Colores - Corazón de Suroeste" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    <p>
-      La <span>Navidad</span> llega a las calles de Badajoz de la mano de
-      Corazón de Suroeste. Un villancico lleno de <span>ilusión y esperanza</span>,
-      con un videoclip rodado bajo las luces navideñas de la ciudad, para
-      compartir estas fiestas con las personas que más queremos.
-    </p>
+    <article class="video">
+      <h3 class="pb-2">I Only Want You to Get Used to Me</h3>
+      <iframe src="https://www.youtube.com/embed/zUZA1tYmRq0" title="I Only Want You to Get Used to Me - Corazón de Suroeste" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <p>
+        «Yo solo quiero que te acostumbres a mí». Una canción <span>íntima y sincera</span>
+        sobre el deseo de formar parte de la vida de alguien sin exigir nada
+        a cambio, porque a veces los sentimientos más grandes se esconden en
+        los <span>deseos más sencillos</span>.
+      </p>
+    </article>
 
-    <h3 class="pb-2">I Only Want You to Get Used to Me</h3>
-    <iframe style="width: 100%; height: 315px;" src="https://www.youtube.com/embed/zUZA1tYmRq0" title="I Only Want You to Get Used to Me - Corazón de Suroeste" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    <p>
-      «Yo solo quiero que te acostumbres a mí». Una canción <span>íntima y sincera</span>
-      sobre el deseo de formar parte de la vida de alguien sin exigir nada
-      a cambio, porque a veces los sentimientos más grandes se esconden en
-      los <span>deseos más sencillos</span>.
-    </p>
+    <article class="video">
+      <h3 class="pb-2">Día del cambio climático</h3>
+      <iframe src="https://www.youtube.com/embed/m9sqYh5dIBw" title="YouTube video player climate change" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <p>
+        La música se une a la lucha por nuestro planeta. En el Día del Cambio Climático,
+        <span>Corazón de suroeste</span> nos regala una canción que nos conecta con la naturaleza
+        y nos invita a <span>valorar nuestro entorno</span>. Con cada nota, el artista nos recuerda
+        la importancia de cuidar nuestro hogar y trabajar juntos por un <span>futuro más sostenible</span>.
+      </p>
+    </article>
 
-    <h3 class="pb-2">Día del cambio climático</h3>
-    <iframe style="width: 100%; height: 315px;" src="https://www.youtube.com/embed/m9sqYh5dIBw" title="YouTube video player climate change" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe> 
-    <p>
-      La música se une a la lucha por nuestro planeta. En el Día del Cambio Climático,
-      <span>Corazón de suroeste</span> nos regala una canción que nos conecta con la naturaleza
-      y nos invita a <span>valorar nuestro entorno</span>. Con cada nota, el artista nos recuerda
-      la importancia de cuidar nuestro hogar y trabajar juntos por un <span>futuro más sostenible</span>.
-    </p> 
+    <article class="video">
+      <h3 class="pb-2">Concierto Fundación Caja Badajoz</h3>
+      <iframe src="https://www.youtube.com/embed/0eAJvVAJcz0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <p>
+        Un <span>atardecer mágico</span> en Badajoz, con la ciudad a tus pies.
+        El último concierto de Corazón de Suroeste en la terraza de la
+        Fundación Caja Badajoz nos regaló una experiencia <span>única</span>, con la
+        música como banda sonora y las vistas más impresionantes de nuestros
+        monumentos como telón de fondo, creando un ambiente <span>íntimo y especial</span>.
+      </p>
+    </article>
 
-    <h3 class="pb-2">Concierto Fundación Caja Badajoz</h3>
-    <iframe style="width: 100%; height: 315px;" src="https://www.youtube.com/embed/0eAJvVAJcz0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe> 
-    <p>
-      Un <span>atardecer mágico</span> en Badajoz, con la ciudad a tus pies.
-      El último concierto de Corazón de Suroeste en la terraza de la
-      Fundación Caja Badajoz nos regaló una experiencia <span>única</span>, con la
-      música como banda sonora y las vistas más impresionantes de nuestros
-      monumentos como telón de fondo, creando un ambiente <span>íntimo y especial</span>.
-    </p>    
-    <h3 class="pb-2">Concierto RUCAB</h3>
-    <iframe style="width: 100%; height: 315px;" src="https://www.youtube.com/embed/ZlhXcK517B0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-
-    <iframe style="width: 100%; height: 315px;" src="https://www.youtube.com/embed/KPpgNPvK9_E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-
-
+    <article class="video video-doble">
+      <h3 class="pb-2">Concierto RUCAB</h3>
+      <iframe src="https://www.youtube.com/embed/ZlhXcK517B0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/KPpgNPvK9_E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </article>
+  </section>
 </main>
-
-
-
-
-
-

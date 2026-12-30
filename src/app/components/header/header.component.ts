@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { NavigationEnd, Router } from '@angular/router';
 import { filter } from 'rxjs';
 
@@ -9,7 +9,14 @@ import { filter } from 'rxjs';
 })
 export class HeaderComponent {
 
+  @Input() paginaActual = 'inicio';
   @Output() selectedHamb = new EventEmitter<string>();
+
+  opciones = [
+    { pagina: 'inicio', texto: 'Inicio' },
+    { pagina: 'discografia', texto: 'Discografía' },
+    { pagina: 'biografia', texto: 'Biografía' }
+  ];
 
   constructor(private router: Router) { }
 

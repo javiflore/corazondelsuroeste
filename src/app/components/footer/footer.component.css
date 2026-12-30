@@ -15,3 +15,24 @@ a{
     text-decoration: underline;
     font-size: small;
 }
+
+/* ---------- Ordenador ---------- */
+@media (min-width: 992px) {
+    .row {
+        max-width: 24rem;
+        margin: 0 auto;
+    }
+
+    span {
+        font-size: 36px;
+    }
+
+    a:hover,
+    .avisoslegales:hover {
+        color: #fff;
+    }
+
+    .avisoslegales {
+        cursor: pointer;
+    }
+}

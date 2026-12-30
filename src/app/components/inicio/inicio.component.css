@@ -1,3 +1,9 @@
+/* Separación entre un vídeo y el siguiente */
+main > p + h3,
+main > iframe + iframe {
+    margin-top: 3rem;
+}
+
 main > div{
     padding: 10px 0 25px 0;
 }

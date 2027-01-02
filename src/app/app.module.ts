@@ -9,6 +9,7 @@ import { FooterComponent } from './components/footer/footer.component';
 import { AvisosLegalesComponent } from './components/avisos-legales/avisos-legales.component';
 import { BiografiaComponent } from './components/biografia/biografia.component';
 import { DiscografiaComponent } from './components/discografia/discografia.component';
+import { VideoComponent } from './components/video/video.component';
 
 @NgModule({
   declarations: [
@@ -18,7 +19,8 @@ import { DiscografiaComponent } from './components/discografia/discografia.compo
     FooterComponent,
     AvisosLegalesComponent,
     BiografiaComponent,
-    DiscografiaComponent
+    DiscografiaComponent,
+    VideoComponent
   ],
   imports: [
     BrowserModule,

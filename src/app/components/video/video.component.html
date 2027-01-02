@@ -1,0 +1,13 @@
+<iframe *ngIf="url; else caratula" #marco [src]="url" [title]="titulo" (load)="marco.focus()"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+
+<ng-template #caratula>
+  <button type="button" [attr.aria-label]="'Reproducir el vídeo ' + titulo" (click)="reproducir()">
+    <img [src]="'./assets/videos/' + id + '.jpg'" alt="" loading="lazy">
+    <span class="bi bi-play-fill" aria-hidden="true"></span>
+  </button>
+  <small>Al reproducirlo se conecta con YouTube (Google), que puede usar cookies.
+    <a href="#avisos-legales">Más información</a></small>
+</ng-template>

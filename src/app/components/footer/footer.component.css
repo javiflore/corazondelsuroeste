@@ -12,6 +12,7 @@ a{
 }
 
 .avisoslegales{
+    display: block;
     text-decoration: underline;
     font-size: small;
 }
@@ -27,12 +28,7 @@ a{
         font-size: 36px;
     }
 
-    a:hover,
-    .avisoslegales:hover {
+    a:hover {
         color: #fff;
-    }
-
-    .avisoslegales {
-        cursor: pointer;
     }
 }

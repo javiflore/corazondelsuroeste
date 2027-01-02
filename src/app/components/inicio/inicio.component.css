@@ -1,11 +1,11 @@
-.video iframe {
+.video app-video {
     width: 100%;
     height: 315px;
 }
 
 /* Separación entre un vídeo y el siguiente */
 .video + .video,
-.video iframe + iframe {
+.video app-video + app-video {
     margin-top: 3rem;
 }
 
@@ -147,11 +147,11 @@ a{
   }
 
   .video + .video,
-  .video iframe + iframe {
+  .video app-video + app-video {
     margin-top: 0;
   }
 
-  .video iframe {
+  .video app-video {
     display: block;
     height: auto;
     aspect-ratio: 16 / 9;
@@ -174,8 +174,8 @@ a{
     column-gap: 3rem;
   }
 
-  .video:first-child iframe,
-  .video:nth-child(even):nth-last-child(2) iframe {
+  .video:first-child app-video,
+  .video:nth-child(even):nth-last-child(2) app-video {
     grid-area: 1 / 1 / -1 / 2;
     margin: 0;
   }

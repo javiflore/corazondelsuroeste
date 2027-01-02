@@ -21,12 +21,13 @@
     <hr>
   </div>
 
-  <!-- Para añadir un vídeo: copia un <article class="video"> y ponlo el primero.
+  <!-- Para añadir un vídeo: copia un <article class="video">, ponlo el primero y guarda
+       su carátula en src/assets/videos/<id>.jpg (https://i.ytimg.com/vi/<id>/maxresdefault.jpg).
        En ordenador, el primero sale destacado y los demás en dos columnas. -->
   <section class="videos">
     <article class="video">
       <h3 class="pb-2">Hadas de Colores, villancico de Navidad 2026</h3>
-      <iframe src="https://www.youtube.com/embed/MWzPTiVz2NM" title="Hadas de Colores - Corazón de Suroeste" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <app-video id="MWzPTiVz2NM" titulo="Hadas de Colores"></app-video>
       <p>
         La <span>Navidad</span> llega a las calles de Badajoz de la mano de
         Corazón de Suroeste. Un villancico lleno de <span>ilusión y esperanza</span>,
@@ -37,7 +38,7 @@
 
     <article class="video">
       <h3 class="pb-2">I Only Want You to Get Used to Me</h3>
-      <iframe src="https://www.youtube.com/embed/zUZA1tYmRq0" title="I Only Want You to Get Used to Me - Corazón de Suroeste" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <app-video id="zUZA1tYmRq0" titulo="I Only Want You to Get Used to Me"></app-video>
       <p>
         «Yo solo quiero que te acostumbres a mí». Una canción <span>íntima y sincera</span>
         sobre el deseo de formar parte de la vida de alguien sin exigir nada
@@ -48,7 +49,7 @@
 
     <article class="video">
       <h3 class="pb-2">Día del cambio climático</h3>
-      <iframe src="https://www.youtube.com/embed/m9sqYh5dIBw" title="YouTube video player climate change" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <app-video id="m9sqYh5dIBw" titulo="Día del cambio climático"></app-video>
       <p>
         La música se une a la lucha por nuestro planeta. En el Día del Cambio Climático,
         <span>Corazón de suroeste</span> nos regala una canción que nos conecta con la naturaleza
@@ -59,7 +60,7 @@
 
     <article class="video">
       <h3 class="pb-2">Concierto Fundación Caja Badajoz</h3>
-      <iframe src="https://www.youtube.com/embed/0eAJvVAJcz0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <app-video id="0eAJvVAJcz0" titulo="Concierto Fundación Caja Badajoz"></app-video>
       <p>
         Un <span>atardecer mágico</span> en Badajoz, con la ciudad a tus pies.
         El último concierto de Corazón de Suroeste en la terraza de la
@@ -71,8 +72,8 @@
 
     <article class="video video-doble">
       <h3 class="pb-2">Concierto RUCAB</h3>
-      <iframe src="https://www.youtube.com/embed/ZlhXcK517B0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      <iframe src="https://www.youtube.com/embed/KPpgNPvK9_E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <app-video id="ZlhXcK517B0" titulo="Concierto RUCAB, primera parte"></app-video>
+      <app-video id="KPpgNPvK9_E" titulo="Concierto RUCAB, segunda parte"></app-video>
     </article>
   </section>
 </main>
